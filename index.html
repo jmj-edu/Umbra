@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Umbra is an AI assistant editor that works inside Premiere Pro and takes over the mundane parts of editing.">
+    <title>Umbra Homepage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+        <img src="images/umbra-logo.svg" width="40" height="40" alt="A purple crescent moon">
+        <h1>Umbra</h1>
+        <p>An Ai assistant editor that works with you</p>
+        </header>
+    <nav>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="features.html">Features</a>
+       <a href="beta.html">Join the Beta</a>
+    </nav>
+    <main id="main">
+        <section>
+             <h2>What is Umbra?</h2>
+                <p>Umbra is an AI powered assistant editor that's primary use is to help take the mundane work out of editing and bring back the creative choices.</p>
+        </section>
+            <img src="images/umbra-main.png" srcset="images/umbra-main-2x.png 2x" width="720" height="405" alt="The Umbra panel inside Premiere Pro">
+        <section id="how">
+            <h2>How it works</h2>
+            <ul>
+                <li><b>The bridge.</b> Umbra is a bridge. It connects the Umbra app to your editing software (the NLE) using MCP, a standard way for an AI to see and control another program. In Premiere it shows up as a panel that looks built in.</li>
+                <li><b>The plugins.</b> Every tool, like stem splitting or auto-sync, is a plugin that connects through the bridge. Umbra comes with a few, and because it is open source, anyone can make their own.</li>
+                <li><b>You ask.</b> Today you type a request into a prompt box, like you would in Claude or ChatGPT, and Umbra does the work in your project.</li>
+            </ul>
+            <p>Umbra also scans your timeline and bins, so footage you bring in can be categorized and tagged without you doing it by hand. Tagging is still being built. See the <a href="features.html">feature list</a> for what works today.</p>
+        </section>
+        <section>
+            <h2>Why I am building it</h2>
+            <p>The goal is to put the editing back in the editor's hands. The mundane jobs, like splitting stems, syncing clips, and trimming heads and tails, take hours and are mentally draining. Umbra does them so you can spend your time on the creative cut.</p>
+            <p>I lost my love of editing for a while. It stopped being fun and felt like a chore. Then I edited a friend's film that was organized well, so I had very little mundane work at the start, and I fell back in love with it. I realized that if every project could start like that, I would enjoy editing so much more. Umbra began as a tool to organize projects, and it is growing into much more than that.</p>
+        </section>
+        <section>
+            <h2>What is coming next</h2>
+            <p>I am working on a hands-free voice mode, so you can talk to Umbra like a human assistant editor instead of typing, as well as a auto assembly mode that reads and analyzes your script and then assembels a first cut according to the script.<a href="beta.html">Sign up to test it</a> and help decide what gets built first.</p>
+        </section>
+    </main>
+
+    <aside>
+        <section>
+            <h2>Quick Facts</h2>
+            <ul>
+                <li>Status: test builds running on Mac with Premiere Pro</li>
+                <li>Open source: planned, no public repository yet</li>
+                <li>Windows: in development, it connects but is a few updates behind</li>
+                <li>Planned: DaVinci Resolve and Avid</li>
+                <li>Made by: James Johansen</li>
+             </ul>
+        </section>
+        <section>
+            <h2>List of Features</h2>
+            <ul>
+                <li>Media Analysis</li>
+                <li>Clip Tagging</li>
+                <li>Auto Assembly</li>
+                <li>Stem-Seapration</li>
+                <li>Auto Splitting Clips</li>
+                <li>AI-Upscalling</li>
+                <li>Auto-Orginization</li>
+                </ul>
+        </section>
+        <section>
+            <h2>Integration</h2>
+            <p>As of right now the build is only on Premiere Pro for Macs, but a windows build is in development, and I am looking to expand it to DaVinci Resolve and Avid in the near future.</p>
+        </section>
+    </aside>
+
+        <footer>
+            <p>Umbra is a student project by James Johansen.</p>
+            <p>Credits: the logo, screenshots, and text are my own. The font is JetBrains Mono, used under the SIL Open Font License.</p>
+        </footer>
+    </div>
+</body>
+</html>

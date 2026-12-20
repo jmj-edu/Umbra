@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="What Umbra can do today, what is in progress, and what is planned.">
+    <title>Umbra Features</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <img src="images/umbra-logo.svg" width="40" height="40" alt="Umbra logo, a purple crescent moon">
+            <h1>Features</h1>
+            <p>What works, what is in progress, what is next</p>
+        </header>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="features.html" aria-current="page">Features</a>
+            <a href="beta.html">Join the Beta</a>
+        </nav>
+
+        <main id="main">
+            <p>Umbra is built from plugins. Each plugin below has a switch, like in the app. Turn one off to see what it looks like.</p>
+            <section id="working">
+                <h2>Working today</h2>
+                <div id="stems-card" class="feature">
+                    <label>
+                        <input type="checkbox" id="stems" checked onchange="toggleFeature('stems')">
+                        Stem splitting
+                    </label>
+                    <p>Splits audio into separate stems, such as dialogue and music. In my tests it took only a few seconds and sounded good.</p>
+                    <p>Status: <span id="stems-status">On</span></p>
+                </div>
+                <p>The Premiere Pro panel and the bridge also work. That is how the plugins reach your project.</p>
+            </section>
+            <img src="images/cutline-window.png" srcset="images/cutline-window-2x.png 2x" width="720" height="405" alt="The Umbra panel showing the plugin list">
+            <section id="progress">
+                <h2>In progress</h2>
+                <p>These are being built and are not finished. They run, but they still need work.</p>
+                <div id="autosync-card" class="feature">
+                    <label>
+                        <input type="checkbox" id="autosync" checked onchange="toggleFeature('autosync')">
+                        Auto-sync
+                    </label>
+                    <p>Matches separately recorded audio to the right video take and lines it up. Still needs work.</p>
+                    <p>Status: <span id="autosync-status">On</span></p>
+                </div>
+                <div id="search-card" class="feature">
+                    <label>
+                        <input type="checkbox" id="search" checked onchange="toggleFeature('search')">
+                        Transcript search
+                    </label>
+                    <p>Turns dialogue into text so you can search for a line and jump to it. Still needs work.</p>
+                    <p>Status: <span id="search-status">On</span></p>
+                </div>
+                <p><strong>Tagging.</strong> Person and no-person tagging works, but it is not well connected to the rest of Umbra yet, so it is not useful in a real edit.</p>
+                <p><strong>Timeline and bin scanning.</strong> Umbra scans your timeline and bins so new footage can be categorized and tagged automatically. It mostly works and needs more development.</p>
+            </section>
+            <section id="planned">
+                <h2>Planned</h2>
+                <ul>
+                    <li>AI flagging of good and bad takes, so you do not sift through hours of footage</li>
+                    <li>Trimming the heads and tails of clips</li>
+                    <li>Hands-free voice mode</li>
+                    <li>DaVinci Resolve and Avid support</li>
+                </ul>
+            </section>
+            <section id="results">
+                <h2>What I have found so far</h2>
+                <table>
+                    <thead>
+                        <tr><th scope="col">Plugin</th><th scope="col">Where it stands</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Stem splitting</td><td>Works well. Takes a few seconds and sounds good.</td></tr>
+                        <tr><td>Auto-sync</td><td>Needs work.</td></tr>
+                        <tr><td>Transcript search</td><td>Needs work.</td></tr>
+                    </tbody>
+                </table>
+                <p>None of the big features are close to finished yet. Smaller parts are slowly coming together, and testers help me decide what to fix first.</p>
+            </section>
+            <section id="example">
+                <h2>Stem splitting example</h2>
+                <p>Here is a song before and after umbra split it.</p>
+                <div class="feature">
+                    <p><strong>Original mix</strong></p>
+                    <audio controls src="media/Ricchi-E-Poveri-Sara-Perche-Ti-Amo.mp3" aria-label="Original mix before splitting"></audio>
+                </div>
+                <div class="feature">
+                    <p><strong>Dialogue stem</strong></p>
+                    <audio controls src="media/audio-vocals.mp3" aria-label="Dialogue stem after splitting"></audio>
+                </div>
+                <div class="feature">
+                    <p><strong>Music stem</strong></p>
+                    <audio controls src="media/audio-music.mp3" aria-label="Music stem after splitting"></audio>
+                </div>
+                <p>Audio example: "Sarà perché ti amo" by Ricchi e Poveri, used here only to demonstrate stem splitting.</p>
+            </section>
+        </main>
+        <aside>
+            <section>
+                <h2>On This Page</h2>
+                <ul>
+                    <li><a href="#working">Working today</a></li>
+                    <li><a href="#progress">In progress</a></li>
+                    <li><a href="#planned">Planned</a></li>
+                    <li><a href="#results">What I have found</a></li>
+                    <li><a href="#example">Stem example</a></li>
+                </ul>
+            </section>
+        </aside>
+        <footer>
+            <p>Umbra is a student project by James Johansen.</p>
+            <p>Credits: the logo, screenshots, and text are my own. The font is JetBrains Mono, used under the SIL Open Font License.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
